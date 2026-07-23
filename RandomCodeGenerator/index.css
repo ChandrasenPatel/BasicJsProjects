@@ -1,0 +1,9 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    /* left-right */
+    align-items: center;
+    /* top-bottom */
+    background-color: beige;
+}

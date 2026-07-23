@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HeartMatch</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body style="margin-top:20px; height:350px; display:flex; justify-content:center;align-items: center;">
+
+    <div style="background-color:antiquewhite; width:400px; padding:20px; border-radius:10px;">
+
+        <h1 style="text-align:center;">
+            <span style="color:red;">&#10084;</span> Match
+        </h1>
+
+        <form style="display:flex; flex-direction:column; align-items:center; gap:15px;">
+
+            <div style="display:flex; align-items:center; gap:10px;">
+                <label for="male">Male:</label>
+                <input id="male" type="text" placeholder="eg.amit" required>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:10px;">
+                <label for="female">Female:</label>
+                <input id="female" type="text" placeholder="eg.Nimita" required>
+            </div>
+
+            <button type="submit">Submit</button>
+
+        </form>
+        <h2 id="res" style="margin-left:84px;"></h2>
+
+    </div>
+
+</body>
+<script src="index.js"></script>
+
+</html>
